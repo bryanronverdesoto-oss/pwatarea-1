@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 10 - Página Web Completa</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f4f8;
+      color: #333;
+    }
+
+    /* --- Encabezado --- */
+    header {
+      background-color: #1565c0;
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    header p {
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+
+    /* --- Barra de navegación --- */
+    nav {
+      background-color: #0d47a1;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 5px 15px;
+      font-weight: bold;
+      transition: color 0.3s, background-color 0.3s;
+      padding: 8px 12px;
+      border-radius: 5px;
+    }
+
+    nav a:hover {
+      background-color: white;
+      color: #0d47a1;
+    }
+
+    /* --- Estructura general --- */
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    article {
+      flex: 3;
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    aside {
+      flex: 1;
+      background-color: #e3f2fd;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #1565c0;
+    }
+
+    footer {
+      background-color: #1565c0;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    /* --- Responsividad --- */
+    @media (max-width: 768px) {
+      main {
+        flex-direction: column;
+      }
+      article, aside {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>Bryan Ron Verdesoto</h1>
+    <p>Estudiante de Ingeniería en Sistemas Inteligentes | Amante del diseño 3D y la programación web</p>
+  </header>
+
+  <!-- Barra de navegación -->
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#biografia">Biografía</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#contacto">Contacto</a>
+    <a href="https://www.instagram.com/bryan_ron35?igsh=dGlzbmtzbmd4ODN4&utm_source=qr" target="_blank">Instagram</a>
+  </nav>
+
+  <!-- Contenido principal -->
+  <main>
+    <article id="inicio">
+      <h2>Inicio</h2>
+      <p>Bienvenido a mi página personal. Aquí comparto información sobre mis intereses, mis estudios y mis proyectos en desarrollo web y modelos 3D. Mi objetivo es seguir creciendo como profesional y combinar la creatividad con la tecnología.</p>
+
+      <h2 id="biografia">Biografía</h2>
+      <p>Mi nombre es <strong>Bryan Ron Verdesoto</strong>. Soy estudiante de Ingeniería en Sistemas Inteligentes y me apasiona la tecnología, la programación y el diseño digital. Disfruto crear páginas web funcionales y visualmente agradables.</p>
+
+      <h2 id="hobbies">Hobbies</h2>
+      <p>En mi tiempo libre me gusta escuchar música, practicar deportes y crear modelos 3D. Estas actividades me inspiran a explorar nuevas formas de diseño y mantener un equilibrio entre creatividad y técnica.</p>
+
+      <h2 id="contacto">Contacto</h2>
+      <p>Si deseas ponerte en contacto conmigo, puedes escribirme a mi correo personal:  
+        <a href="mailto:bryanronverdesoto@gmail.com">bryanronverdesoto@gmail.com</a>
+      </p>
+    </article>
+
+    <aside>
+      <h2>Mis redes</h2>
+      <p><a href="https://www.instagram.com/bryan_ron35?igsh=dGlzbmtzbmd4ODN4&utm_source=qr" target="_blank">Instagram</a></p>
+      <p><a href="https://www.facebook.com/" target="_blank">Facebook</a></p>
+      <hr>
+      <h2>Datos rápidos</h2>
+      <ul>
+        <li>📍 Ecuador</li>
+        <li>🎓 Sistemas Inteligentes</li>
+        <li>💻 Desarrollo Web</li>
+        <li>🎨 Modelado 3D</li>
+      </ul>
+    </aside>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    © 2025 Bryan Ron Verdesoto | Programación Web Avanzada
+  </footer>
+</body>
+</html>

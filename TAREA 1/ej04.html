@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 4 - Formulario básico</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f3f3;
+      text-align: center;
+      padding: 50px;
+    }
+
+    form {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      margin: 0 auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    input {
+      width: 90%;
+      padding: 8px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <h1>Formulario básico</h1>
+
+  <form id="miFormulario">
+    <label>Nombre:</label><br>
+    <input type="text" id="nombre" required><br>
+
+    <label>Correo electrónico:</label><br>
+    <input type="email" id="correo" required><br>
+
+    <label>Edad:</label><br>
+    <input type="number" id="edad" required><br>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <script>
+    const formulario = document.getElementById('miFormulario');
+
+    formulario.addEventListener('submit', function(e) {
+      e.preventDefault(); // evita el envío real
+      alert('Sus datos fueron enviados correctamente');
+      formulario.reset(); // limpia los campos
+      location.reload(); // recarga la página
+    });
+  </script>
+</body>
+</html>

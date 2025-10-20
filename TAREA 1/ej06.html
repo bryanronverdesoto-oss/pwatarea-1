@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 6 - Diseño de caja con slider</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f4f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .caja {
+      position: relative;
+      width: 400px;
+      height: 250px;
+      border: 3px solid #1565c0;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    .slider {
+      width: 300%;
+      height: 100%;
+      display: flex;
+      animation: slide 12s infinite;
+    }
+
+    .slider img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(0%); }
+      33% { transform: translateX(-100%); }
+      66% { transform: translateX(-200%); }
+      100% { transform: translateX(0%); }
+    }
+
+    .texto-centro {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: 1.3em;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="caja">
+    <div class="slider">
+      <img src="https://picsum.photos/id/1025/400/250" alt="Modelo 3D 1">
+      <img src="https://picsum.photos/id/1039/400/250" alt="Modelo 3D 2">
+      <img src="https://picsum.photos/id/1041/400/250" alt="Modelo 3D 3">
+    </div>
+    <div class="texto-centro">
+      Paisajes
+    </div>
+  </div>
+
+</body>
+</html>
